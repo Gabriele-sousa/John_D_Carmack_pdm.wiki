@@ -1,3 +1,7 @@
+## Protótipo completo.
+
+![image](https://github.com/user-attachments/assets/0631c62a-0788-4cbc-b185-b0f42f9a0ecb)
+
 # Tela de abertura do APP.
 
 ![image](https://github.com/user-attachments/assets/85074bd8-8a7b-44b2-8a69-8b245d9908b6)
