@@ -1,1 +1,1 @@
-# Aqui estão as prints do protótipo, conforme foi orientado.
+## Aqui estão as prints do protótipo, conforme foi orientado.
