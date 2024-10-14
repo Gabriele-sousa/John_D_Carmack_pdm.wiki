@@ -10,7 +10,7 @@ Esta tela aparecerá assim que o usuário abrir o aplicativo.
 ## Tela Inicial.
 Assim que clicar na primeira tela, o usuário irá ser direcionado a tela inicial.
 
-![image](https://github.com/user-attachments/assets/a454bf71-b401-4239-b29a-650f7219ef74)
+![image](https://github.com/user-attachments/assets/4872aad6-9849-4e1c-82b7-45d2b45585fe)
 
 ## Biografia.
 Clicando no símbolo do meio (do jogo Quake 4) na parte inferior da tela, ele irá para a tela de biografia do aplicativo.
