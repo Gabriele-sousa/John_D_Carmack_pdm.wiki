@@ -5,7 +5,28 @@ O jogo Doom 3, se passa em um universo controlado de forma opressiva e apocal
 
 Doom é um jogo de tiro em primeira pessoa, que é jogado através do ponto de vista do personagem principal. O objetivo de cada fase é simplesmente encontrar a saída que leva ao próximo nível, um botão com um sinal "EXIT" em vermelho, enquanto que o objetivo é sobreviver a todos os perigos ao longo do caminho.
 
- <a href="https://th.bing.com/th/id/R.08453cf3196eb560a441ceaaeb9d0af4?rik=OvyrdnP7CfqUeg&riu=http%3a%2f%2fwallpapercave.com%2fwp%2fwPknXUt.jpg&ehk=gt%2bI%2bZAtAwWhYAu1GX41%2bJqrR18rHzx6xYU2%2f%2fKicAY%3d&risl=&pid=ImgRaw&r=0" width="600">
+colocar imagem do doom 3 aqui
+ <a href=" weight""600">
+
+***
+
+### Quake 4
+Quake 4 é um jogo de tiro em primeira pessoa ambientado em um mundo onde os humanos lutam para destruir uma grande ameaça: os Stroggs, uma raça alienígena que combina partes orgânicas com implantes cibernéticos para aumentar suas capacidades assassinas. Com belos gráficos proporcionados pela engine do Doom 3, o jogo entra para a lista de grandes lançamentos da famosa Id Software.
+
+A jogabilidade é caracterizada por ação frenética e objetivos rápidos, que requerem pouco raciocínio e muitos tiros. Suporta até 16 jogadores simultaneamente e a missão de Kane é invadir o complexo central e matar o cérebro principal dos Stroggs, o que incapacita os outros alienígenas.
+
+colocar imagem do quake 4 aqui
+< a href="" weight"600">
+
+***
+
+### Wolfenstein 3D
+Durante a II Guerra Mundial, William “B.J.” Blazkowicz, um agente de elite dos Aliados, recebeu a missão de infiltrar-se no Castelo Wolfenstein para roubar os planos da Operação Eisenfaust, um projeto nazista que visa criar um exército de mutantes. Após ser capturado, Blazkowicz conseguiu escapar, mas agora enfrenta um labirinto repleto de soldados armados. Sua nova missão é roubar os planos secretos antes que os nazis possam concretizar sua ameaça.
+
+É um jogo de tiro em primeira pessoa, em que o  jogador enfrenta inimigos com diversas armas. A exploração permite coletar itens e descobrir segredos, enquanto a inteligência artificial dos inimigos aumenta o desafio. Com gráficos simples e uma estética retro, o jogo estabeleceu muitas bases para o gênero FPS.
+
+colocar imagem do Wolftein aqui
+< a href="" weight"600">
 
 ***
 
