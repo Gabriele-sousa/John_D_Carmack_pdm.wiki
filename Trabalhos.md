@@ -5,8 +5,8 @@ O jogo Doom 3, se passa em um universo controlado de forma opressiva e apocal
 
 Doom é um jogo de tiro em primeira pessoa, que é jogado através do ponto de vista do personagem principal. O objetivo de cada fase é simplesmente encontrar a saída que leva ao próximo nível, um botão com um sinal "EXIT" em vermelho, enquanto que o objetivo é sobreviver a todos os perigos ao longo do caminho.
 colocar imagem do doom 3 aqui
- 
-<center> <img src="https://github.com/Gabriele-sousa/John_D_Carmack_pdm/blob/main/img/doom3.png" width="600"> </center>
+
+ <img src="https://github.com/Gabriele-sousa/John_D_Carmack_pdm/blob/main/img/doom3.png" width="600"> 
 
 ***
 
@@ -15,8 +15,8 @@ Quake 4 é um jogo de tiro em primeira pessoa ambientado em um mundo onde os hum
 
 A jogabilidade é caracterizada por ação frenética e objetivos rápidos, que requerem pouco raciocínio e muitos tiros. Suporta até 16 jogadores simultaneamente e a missão de Kane é invadir o complexo central e matar o cérebro principal dos Stroggs, o que incapacita os outros alienígenas.
 
-colocar imagem do quake 4 aqui
-< a href="" weight"600">
+
+<img src="https://github.com/Gabriele-sousa/John_D_Carmack_pdm/blob/main/img/quake4.png" weight"600">
 
 ***
 
@@ -26,7 +26,8 @@ Durante a II Guerra Mundial, William “B.J.” Blazkowicz, um agente de elite d
 É um jogo de tiro em primeira pessoa, em que o  jogador enfrenta inimigos com diversas armas. A exploração permite coletar itens e descobrir segredos, enquanto a inteligência artificial dos inimigos aumenta o desafio. Com gráficos simples e uma estética retro, o jogo estabeleceu muitas bases para o gênero FPS.
 
 colocar imagem do Wolftein aqui
-< a href="" weight"600">
+
+<img src="https://github.com/Gabriele-sousa/John_D_Carmack_pdm/blob/main/img/wolfstenin3d.png" weight"600">
 
 ***
 
