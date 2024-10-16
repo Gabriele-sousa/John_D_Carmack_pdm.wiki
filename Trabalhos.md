@@ -16,7 +16,7 @@ Quake 4 é um jogo de tiro em primeira pessoa ambientado em um mundo onde os hum
 A jogabilidade é caracterizada por ação frenética e objetivos rápidos, que requerem pouco raciocínio e muitos tiros. Suporta até 16 jogadores simultaneamente e a missão de Kane é invadir o complexo central e matar o cérebro principal dos Stroggs, o que incapacita os outros alienígenas.
 
 
-<img src="https://github.com/Gabriele-sousa/John_D_Carmack_pdm/blob/main/img/quake4.png" weight"600">
+<img src="https://github.com/Gabriele-sousa/John_D_Carmack_pdm/blob/main/img/quake4.png" width="600">
 
 ***
 
@@ -27,7 +27,7 @@ Durante a II Guerra Mundial, William “B.J.” Blazkowicz, um agente de elite d
 
 colocar imagem do Wolftein aqui
 
-<img src="https://github.com/Gabriele-sousa/John_D_Carmack_pdm/blob/main/img/wolfstenin3d.png" weight"600">
+<img src="https://github.com/Gabriele-sousa/John_D_Carmack_pdm/blob/main/img/wolfstenin3d.png" width="600">
 
 ***
 
