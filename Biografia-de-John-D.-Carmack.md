@@ -14,5 +14,7 @@ A visão de Carmack e a inspiração definiram o padrão para inúmeros outros q
 ## Referências
 
 https://bojoga.com.br/artigos/dossie-retro/john-carmack-o-magnifico-do-fps/
+
 https://www.tecmundo.com.br/voxel/267466-historia-john-romero-carmack-revolucionaram-jogos-pc.htm
+
 https://pt.wikipedia.org/wiki/John_Carmack
