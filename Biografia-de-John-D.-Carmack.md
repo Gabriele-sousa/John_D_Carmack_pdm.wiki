@@ -10,3 +10,9 @@ Carmack finalmente conseguiu um trabalho de programação constante com a Softdi
 Estimulados pelo sucesso do jogo Commander Keen, os quatro amigos deixaram a Softdisk em 1991 para formar sua própria empresa, a id Software, que foi fundada em Madison, Wisconsin. Graças a um relacionamento por acaso com a Apogee Software que viu muitos dos primeiros lançamentos da id Software distribuídos via shareware, o trabalho de Carmack em títulos como Commander Keen, Wolfenstein 3D, Doom e Quake o tornou sinônimo de jogos com mecânicas exclusivas que impulsionaram a tecnologia e o embaixador de todas as coisas relacionadas ao jogo tecnológico.
 
 A visão de Carmack e a inspiração definiram o padrão para inúmeros outros que o seguem. Argumentou-se que muitas das técnicas de programação mais populares da atualidade não teriam sido uma realidade se Carmack não tivesse aberto o caminho para elas primeiro.
+
+## Referências
+
+https://bojoga.com.br/artigos/dossie-retro/john-carmack-o-magnifico-do-fps/
+https://www.tecmundo.com.br/voxel/267466-historia-john-romero-carmack-revolucionaram-jogos-pc.htm
+https://pt.wikipedia.org/wiki/John_Carmack
