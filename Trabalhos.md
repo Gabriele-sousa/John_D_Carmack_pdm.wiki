@@ -4,9 +4,9 @@
 O jogo Doom 3, se passa em um universo controlado de forma opressiva e apocalíptico, gira em torno de um fuzileiro espacial sem nome que trabalha para a UAC (Union Aerospace Corporation), lutando contra legiões de demônios e mortos-vivos no submundo e na terra de uma invasão apocalíptica, a fim de sobreviver e posteriormente, na história, salvar a humanidade do perigo.
 
 Doom é um jogo de tiro em primeira pessoa, que é jogado através do ponto de vista do personagem principal. O objetivo de cada fase é simplesmente encontrar a saída que leva ao próximo nível, um botão com um sinal "EXIT" em vermelho, enquanto que o objetivo é sobreviver a todos os perigos ao longo do caminho.
-
 colocar imagem do doom 3 aqui
- <a href=" weight""600">
+ 
+<center> <img src="https://github.com/Gabriele-sousa/John_D_Carmack_pdm/blob/main/img/doom3.png" width="600"> </center>
 
 ***
 
