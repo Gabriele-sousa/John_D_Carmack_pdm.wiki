@@ -30,4 +30,12 @@ colocar imagem do Wolftein aqui
 <img src="https://github.com/Gabriele-sousa/John_D_Carmack_pdm/blob/main/img/wolfstenin3d.png" width="600">
 
 ***
+Fontes:
 
+https://bdjogos.com.br/pessoa.php?id=2339
+
+https://www.tecmundo.com.br/voxel/267466-historia-john-romero-carmack-revolucionaram-jogos-pc.htm
+
+https://br.ign.com/johncarmack/14624/feature/25-anos-de-id-software-a-historia-do-estudio-que-formou-o-genero-fps
+
+https://melhorfinal.blogspot.com/2013/12/john-carmack-biografia.html?m=1
