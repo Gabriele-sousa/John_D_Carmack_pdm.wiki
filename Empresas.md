@@ -3,23 +3,29 @@
 ### Softdisk
 Carmack trabalhou na Softdisk, uma empresa de desenvolvimento de software, onde participou na criação do jogo Commander Keen. Foi nessa empresa que conheceu John Romero e Adrian Carmack, com quem fundou a id Software em 1991.
 
-img 
+ <img src="https://github.com/Gabriele-sousa/John_D_Carmack_pdm/blob/main/img/logos/images.png" width="400"> 
+
 
 ***
 
 ### Id Software
 Carmack foi cofundador da id Software, empresa que criou os jogos Doom e Quake
 
+<img src="https://github.com/Gabriele-sousa/John_D_Carmack_pdm/blob/main/img/logos/Id_software_logo.png" width="200"> 
+
 ***
 
 ### Oculus
 Carmack foi Diretor Técnico da Oculus VR, empresa de realidade virtual, e ajudou a desenvolver o headset Oculus Rift. A Meta comprou a Oculus em 2014 por US$ 2 bilhões. 
+
+<img src="https://github.com/Gabriele-sousa/John_D_Carmack_pdm/blob/main/img/logos/Oculus.png" width="400"> 
 
 ***
 
 ### Meta
 Carmack trabalhou na Meta por oito anos, mas deixou a empresa por discordar da transição de foco da empresa, que passou de redes sociais para o metaverso. 
 
+<img src="https://github.com/Gabriele-sousa/John_D_Carmack_pdm/blob/main/img/logos/meta.png" width="400">
 
 ***
 
