@@ -36,3 +36,7 @@ Clicando agora no segundo jogo, aparecerá a mesma tela do primeiro, porém, exp
 Assim como nas outras duas telas, esta aqui não é diferente, o usuário também será enviado á uma outra tela explicando um pouco sobre o Wolfenstein 3D.
 
 ![image](https://github.com/user-attachments/assets/62c4e3a3-7bd2-4df2-abff-0c0412830706)
+
+### Widgets:
+
+### Funcionalidades:
