@@ -38,31 +38,22 @@ Assim como nas outras duas telas, esta aqui não é diferente, o usuário també
 ![image](https://github.com/user-attachments/assets/62c4e3a3-7bd2-4df2-abff-0c0412830706)
 
 ### Widgets:
-Text
 
-ListView
-
-Center
-
-Container
-
-AppBar
-
-Column
-
-Row
-
-Image.asset
-
-SizedBox
-
-Icon
-
-Padding
-
-ElevatedButton
+Text;
+ListView;
+Center;
+Container;
+AppBar;
+Column;
+Row;
+Image.asset;
+SizedBox;
+Icon;;
+Padding;
+ElevatedButton;
 
 ### Funcionalidades:
+
 Text: O Text é usado para exibir um texto na interface do usuário.
 ListView: ListView é usado para exibir uma lista rolável de itens.
 Center: O Center é usado para centralizar o conteúdo, tanto na vertical quanto na horizontal.
