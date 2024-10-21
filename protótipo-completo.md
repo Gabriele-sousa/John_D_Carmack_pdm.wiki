@@ -39,4 +39,4 @@ Assim como nas outras duas telas, esta aqui não é diferente, o usuário també
 
 ### Widgets:
 
-### Funcionalidades:
+### Finalidade:
