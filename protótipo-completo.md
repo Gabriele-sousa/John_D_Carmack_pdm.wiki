@@ -39,16 +39,27 @@ Assim como nas outras duas telas, esta aqui não é diferente, o usuário també
 
 ### Widgets:
 Text
+
 ListView
+
 Center
+
 Container
+
 AppBar
+
 Column
+
 Row
+
 Image.asset
+
 SizedBox
+
 Icon
+
 Padding
+
 ElevatedButton
 
 ### Funcionalidades:
