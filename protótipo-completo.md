@@ -8,7 +8,7 @@ Esta tela aparecerá assim que o usuário abrir o aplicativo, clicando na tela o
 ![image](https://github.com/user-attachments/assets/85074bd8-8a7b-44b2-8a69-8b245d9908b6)
 
 ## Tela Inicial.
-nesta tela irá conter uma imagem do Carmack e um texto falando um pouco sobre ele.
+Nesta tela irá conter uma imagem do Carmack e um texto falando um pouco sobre ele.
 
 ![image](https://github.com/user-attachments/assets/4872aad6-9849-4e1c-82b7-45d2b45585fe)
 
