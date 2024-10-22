@@ -37,46 +37,82 @@ Assim como nas outras duas telas, esta aqui não é diferente, o usuário també
 
 ![image](https://github.com/user-attachments/assets/62c4e3a3-7bd2-4df2-abff-0c0412830706)
 
-### Widgets:
+### Widgets
 
-Text;
- ListView;
- Center;
- Container;
- AppBar;
- BottomNavigationBar;
- Column;
- Row;
- Image.asset;
- SizedBox;
- Icon;;
- Padding;
- ElevatedButton;
+Os widgets que serão utilizados para a criação desse aplicativo são:
 
-### Funcionalidades:
+- Text;
 
 Text: O Text é usado para exibir um texto na interface do usuário;
 
-ListView: ListView é usado para exibir uma lista rolável de itens;
+- ListView;
 
-Center: O Center é usado para centralizar o conteúdo, tanto na vertical quanto na horizontal;
+ ListView: ListView é usado para exibir uma lista rolável de itens;
+
+- Center;
+
+Center: O Center é usado para centralizar o conteúdo, tanto na vertical quanto na horizontal; 
+
+- Container;
 
 Container: o Container é usado para definir layouts, aplicar padding, margens, cores e dimensionamento ao seu conteúdo;
 
+- AppBar;
+
 AppBar: A AppBar é uma barra de navegação na parte superior e da tela que exibe o título do app;
+
+- BottomNavigationBar;
 
 BottomNavigationBar: Ele permite criar uma barra de navegação inferior fixa, onde os botões alteram as telas conforme selecionados.
 
+- Column;
+
 Column: Column é um widget usado para organizar o conteúdo em uma lista vertical;
+
+- Row;
 
 Row: Já o Row é usado para organizar o conteúdo de forma horizontal;
 
+- Image.asset;
+
 Image.asset: Carrega e exibe uma imagem a partir dos recursos locais do aplicativo;
 
+- SizedBox;
+ 
 SizedBox: Ele cria um espaço fixo com uma largura e altura definidas.
+
+- Icon;;
 
 Icon: É um widget usado para exibir um ícone gráfico, geralmente representando ações ou informações visuais.
 
+- Padding;
+
 Padding: O Padding adiciona espaçamento interno ao redor de seu conteúdo.
 
+- ElevatedButton;
+
 ElevatedButton: ElevatedButton cria um botão elevado com efeito de sombra, usado para ações interativas.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
