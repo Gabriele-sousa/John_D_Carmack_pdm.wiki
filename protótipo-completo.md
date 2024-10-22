@@ -62,7 +62,7 @@ Center: O Center é usado para centralizar o conteúdo, tanto na vertical quanto
 
 Container: o Container é usado para definir layouts, aplicar padding, margens, cores e dimensionamento ao seu conteúdo;
 
-AppBar: A AppBar é uma barra de navegação na parte superior da tela que exibe o título do app;
+AppBar: A AppBar é uma barra de navegação na parte superior e inferior da tela que exibe o título do app;
 
 Column: Column é um widget usado para organizar o conteúdo em uma lista vertical;
 
