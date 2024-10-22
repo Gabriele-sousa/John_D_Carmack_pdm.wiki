@@ -29,7 +29,7 @@ Carmack trabalhou na Meta por oito anos, mas deixou a empresa por discordar da t
 
 ***
 
-### fontes:
+### Referências:
 
 https://www.google.com/url?sa=t&rct=j&q=&esrc=s&source=web&cd=&cad=rja&uact=8&ved=2ahUKEwjJpbX43ZaJAxXaH7kGHaoKIlkQ-tANegQIChAF&url=https%3A%2F%2Fpt.wikipedia.org%2Fwiki%2FJohn_Carmack%23%3A~%3Atext%3Dcomo%2520programador%2520freelancer.-%2CCarreira%2CLife%2520e%2520Medal%2520of%2520Honor.&usg=AOvVaw3dJr5JnpaGpzZtYBze_WuQ&opi=89978449
 
