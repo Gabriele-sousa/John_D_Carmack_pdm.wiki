@@ -29,8 +29,8 @@ colocar imagem do Wolftein aqui
 
 <img src="https://github.com/Gabriele-sousa/John_D_Carmack_pdm/blob/main/img/wolfstenin3d.png" width="600">
 
-***
-Fontes:
+
+### Referências:
 
 https://bdjogos.com.br/pessoa.php?id=2339
 
