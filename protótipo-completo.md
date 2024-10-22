@@ -1,6 +1,6 @@
 # Protótipo completo.
 
-![image](https://github.com/user-attachments/assets/0631c62a-0788-4cbc-b185-b0f42f9a0ecb)
+![image](https://github.com/user-attachments/assets/d837f420-dcc5-476e-af75-a2d7eb90ddf9)
 
 ## Tela de abertura do APP.
 Esta tela aparecerá assim que o usuário abrir o aplicativo, clicando na tela o usuário irá para a tela inicial.
