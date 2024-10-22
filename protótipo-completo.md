@@ -45,49 +45,73 @@ Os widgets que serão utilizados para a criação desse aplicativo são:
 
 Text: O Text é usado para exibir um texto na interface do usuário;
 
+***
+
 - ListView;
 
  ListView: ListView é usado para exibir uma lista rolável de itens;
+
+***
 
 - Center;
 
 Center: O Center é usado para centralizar o conteúdo, tanto na vertical quanto na horizontal; 
 
+***
+
 - Container;
 
 Container: o Container é usado para definir layouts, aplicar padding, margens, cores e dimensionamento ao seu conteúdo;
+
+***
 
 - AppBar;
 
 AppBar: A AppBar é uma barra de navegação na parte superior e da tela que exibe o título do app;
 
+***
+
 - BottomNavigationBar;
 
 BottomNavigationBar: Ele permite criar uma barra de navegação inferior fixa, onde os botões alteram as telas conforme selecionados.
+
+***
 
 - Column;
 
 Column: Column é um widget usado para organizar o conteúdo em uma lista vertical;
 
+***
+
 - Row;
 
 Row: Já o Row é usado para organizar o conteúdo de forma horizontal;
+
+***
 
 - Image.asset;
 
 Image.asset: Carrega e exibe uma imagem a partir dos recursos locais do aplicativo;
 
+***
+
 - SizedBox;
  
 SizedBox: Ele cria um espaço fixo com uma largura e altura definidas.
+
+***
 
 - Icon;;
 
 Icon: É um widget usado para exibir um ícone gráfico, geralmente representando ações ou informações visuais.
 
+***
+
 - Padding;
 
 Padding: O Padding adiciona espaçamento interno ao redor de seu conteúdo.
+
+***
 
 - ElevatedButton;
 
