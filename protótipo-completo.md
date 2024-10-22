@@ -15,7 +15,7 @@ Nesta tela irá conter uma imagem do Carmack e um texto falando um pouco sobre e
 ## Biografia.
 Clicando no símbolo do meio (do jogo Quake 4) na parte inferior da tela, ele irá para a tela de biografia/empresas do aplicativo, onde terá imagens do John e das empresas em que ele passou, com textos explicando sobre.
 
-![image](https://github.com/user-attachments/assets/045321bb-51c5-4f44-871d-2cee363c4936)
+![image](https://github.com/user-attachments/assets/ccbddf3c-7fec-4cd6-9399-e801cd952a71)
 
 ## Jogos.
 Após clicar no símbolo inferior direito, aparecerá a tela de alguns jogos que Carmack fez ou ajudou a fazer e ao clicar em algum jogo ele mudará para uma outra tela explicando sobre o jogo que foi clicado.
