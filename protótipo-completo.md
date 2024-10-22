@@ -70,7 +70,10 @@ Row: Já o Row é usado para organizar o conteúdo de forma horizontal;
 
 Image.asset: Carrega e exibe uma imagem a partir dos recursos locais do aplicativo;
 
-SizedBox: 
-Icon:
-Padding:
-ElevatedButton:
+SizedBox: Ele cria um espaço fixo com uma largura e altura definidas.
+
+Icon: É um widget usado para exibir um ícone gráfico, geralmente representando ações ou informações visuais.
+
+Padding: O Padding adiciona espaçamento interno ao redor de seu conteúdo.
+
+ElevatedButton: ElevatedButton cria um botão elevado com efeito de sombra, usado para ações interativas.
