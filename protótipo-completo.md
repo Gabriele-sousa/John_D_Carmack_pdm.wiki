@@ -20,7 +20,7 @@ Clicando no símbolo do meio (do jogo Quake 4) na parte inferior da tela, ele ir
 ## Jogos.
 Após clicar no símbolo inferior direito, aparecerá a tela de alguns jogos que Carmack fez ou ajudou a fazer e ao clicar em algum jogo ele mudará para uma outra tela explicando sobre o jogo que foi clicado.
 
-![image](https://github.com/user-attachments/assets/98a1e999-2fbc-4317-967f-64fee389b905)
+![image](https://github.com/user-attachments/assets/6df6a019-c20e-4260-bc67-b2366ede5c5c)
 
 ## Doom 3.
 Clicando em cima do primeiro jogo da tela, o Doom 3, o usuário vai ser mandado para uma outra tela, onde terá imagens e explicações do jogo.
