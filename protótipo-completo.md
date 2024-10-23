@@ -51,18 +51,6 @@ Text: O Text é usado para exibir um texto na interface do usuário;
 
  ListView: ListView é usado para exibir uma lista rolável de itens;
 
-``` ruby
-ListView(
-  padding: const EdgeInsets.all(20.0),
-  children: const <Widget>[
-    Text("I'm dedicating every day to you"),
-    Text('Domestic life was never quite my style'),
-    Text('When you smile, you knock me out, I fall apart'),
-    Text('And I thought I was so smart'),
-  ],
-)
-```
-
 ***
 
 - Center;
@@ -75,34 +63,12 @@ Center: O Center é usado para centralizar o conteúdo, tanto na vertical quanto
 
 Container: o Container é usado para definir layouts, aplicar padding, margens, cores e dimensionamento ao seu conteúdo;
 
-```ruby
-Center(
-  child: Container(
-    margin: const EdgeInsets.all(10.0),
-    color: Colors.amber[600],
-    width: 48.0,
-    height: 48.0,
-  ),
-)
-```
-
 ***
 
 - AppBar;
 
 AppBar: A AppBar é uma barra de navegação na parte superior e da tela que exibe o título do app;
 
-```ruby
-
-appBar: AppBar(
-backgroundColor: Color(#FFFFFF),
-title: Text('jogos', style: TextStyle(color: Colors.white)),
-leading: IconButton(
-icon: Icon(Icons.gamepad , color: Colors.white),
-onPressed: ()f
-Navigator.of(context).pop();
-
-```
 
 ***
 
@@ -151,27 +117,3 @@ Padding: O Padding adiciona espaçamento interno ao redor de seu conteúdo.
 - ElevatedButton;
 
 ElevatedButton: ElevatedButton cria um botão elevado com efeito de sombra, usado para ações interativas.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
