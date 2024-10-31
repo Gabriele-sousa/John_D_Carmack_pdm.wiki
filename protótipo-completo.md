@@ -102,7 +102,7 @@ SizedBox: Ele cria um espaço fixo com uma largura e altura definidas.
 
 ***
 
-- Icon;;
+- Icon;
 
 Icon: É um widget usado para exibir um ícone gráfico, geralmente representando ações ou informações visuais.
 
