@@ -1,150 +1,213 @@
 ## Tela main.dart
 
-No widget MainApp, o tema configura um fundo azul-violeta. A tela principal TelaMenu apresenta uma imagem de título centralizada na parte superior, seguida por quatro botões grandes (Biografia, Álbuns, Prêmios e Curiosidades) que redirecionam para telas específicas (Bio, Alb, Pre e Cur).
+O widget MyApp define o tema da aplicação, utilizando um esquema de cores com base em um tom de roxo profundo e um tema escuro. O MyApp configura a aplicação com a propriedade home definida como MyHomePage, que serve como ponto de entrada inicial da interface.
 
-Cada botão possui um estilo com fundo rosa, texto claro, bordas arredondadas e espaçamento interno significativo. O layout é organizado com espaçamentos entre a imagem e os botões, proporcionando uma estrutura limpa e centralizada.
+Detalhes da Estrutura:
+Tema do App: Configurado com um esquema de cores baseado em roxo profundo (Colors.deepPurple) e com Material 3.
+Tela Principal (MyHomePage):
+Utiliza o widget Scaffold para estruturar a página.
+A variável telaAtual gerencia qual tela está sendo exibida atualmente.
+O método trocandoTela é chamado quando um item da BottomNavigationBar é pressionado, atualizando a telaAtual e exibindo a tela correspondente.
+A lista telas contém widgets de três telas importadas (Home, Biografia e Jogos), que são exibidas de acordo com o índice telaAtual.
+A BottomNavigationBar na parte inferior da tela:
+Apresenta três itens com ícones e rótulos: "Home", "Biografia" e "Jogos".
+O item selecionado é destacado com cor branca, enquanto os não selecionados aparecem em preto.
+O fundo da barra de navegação é vermelho escuro.
 
 
 ```Dart
 import 'package:flutter/material.dart';
-import 'Pre.dart';  
-import 'Cur.dart';
-import 'Bio.dart';
-import 'Alb.dart';
+import 'biografia.dart';
+import 'home.dart';
+import 'pagjogos.dart';
 
 void main() {
-  runApp(const MainApp());
+  runApp(const MyApp());
 }
 
-class MainApp extends StatelessWidget {
-  const MainApp({super.key});
-
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      title: 'Navegação',
       theme: ThemeData(
-        scaffoldBackgroundColor: Color.fromARGB(255, 73, 41, 255), // Define a cor de fundo como transparente
+        colorScheme: ColorScheme.fromSeed(
+          seedColor: Colors.deepPurple,
+          brightness: Brightness.dark,
+        ),
+        useMaterial3: true,
       ),
-      home: const TelaMenu(),
+      home: const MyHomePage(),
     );
   }
 }
 
-class TelaMenu extends StatelessWidget {
-  const TelaMenu({super.key});
+class MyHomePage extends StatefulWidget {
+  const MyHomePage({super.key});
+
+  @override
+  State<MyHomePage> createState() => _MyHomePageState();
+}
+
+class _MyHomePageState extends State<MyHomePage> {
+  int telaAtual = 0;
+
+  void trocandoTela(int novaTela) {
+    setState(() {
+      telaAtual = novaTela;
+    });
+  }
+
+  final List<Widget> telas = [
+    const Home(),
+    const Biografia(),
+    const Jogos(),
+  ];
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      body: telas[telaAtual],
+      bottomNavigationBar: BottomNavigationBar(
+        backgroundColor: Color.fromARGB(255, 180, 0, 0),
+        selectedItemColor: Colors.white,
+        unselectedItemColor: Colors.black,
+        currentIndex: telaAtual,
+        onTap: trocandoTela,
+        items: const [
+          BottomNavigationBarItem(
+            icon: Icon(Icons.home),
+            label: "Home",
+          ),
+          BottomNavigationBarItem(
+            icon: Icon(Icons.person),
+            label: "Biografia",
+          ),
+          BottomNavigationBarItem(
+            icon: Icon(Icons.list),
+            label: "Jogos",
+          ),
+        ],
+      ),
+    );
+  }
+}
+
+
+
+
+```
+<br>
+
+
+![image](https://github.com/user-attachments/assets/0bd5168f-44f2-4761-8df2-d32f243f01b4)
+
+
+## Tela Home
+O aplicativo inclui imagens, texto descritivo e um botão que, ao ser clicado, redireciona o usuário para o perfil do Instagram de Carmack.
+
+Detalhes da Estrutura:
+Lista inicio:
+
+Contém uma instância da classe Inicio, que possui uma imagem, um texto descritivo sobre Carmack, e um título. Essa lista é usada para criar o conteúdo da página.
+Widget Home:
+
+Utiliza um Scaffold com um corpo (body) composto por um Stack para sobrepor elementos.
+Imagem de fundo: É posicionada usando Positioned.fill e preenche toda a tela com a imagem fundotela1.jpg, ajustada para cobrir completamente a área.
+Conteúdo central:
+Um Column centraliza e organiza o layout, mapeando o conteúdo da lista inicio e exibindo-o.
+Imagem de Carmack: Uma imagem é exibida com tamanho fixo de 200x200 pixels.
+Título e texto descritivo: Exibem o nome de Carmack em negrito e o texto descritivo alinhado ao centro.
+Botão de link: Um GestureDetector com uma imagem de ícone (representando o Instagram) que, ao ser tocada, chama a função IrParaSite() para abrir o perfil do Instagram de Carmack.
+Estilo:
+
+O título e o texto são estilizados com a fonte "CharisSIL", tamanho de 20 e cor preta.
+Os elementos têm espaçamento entre si, proporcionando uma estrutura bem distribuída e visualmente agradável.
+Navegação Externa:
+A função IrParaSite() utiliza o pacote url_launcher para redirecionar o usuário ao link do Instagram de Carmack. Se o link não puder ser aberto, é lançada uma exceção com a mensagem "Cannot launch url".
+
+```Dart
+import 'package:url_launcher/url_launcher.dart';
+import 'package:flutter/material.dart';
+import 'Inicio.dart';
+
+final List<Inicio> inicio = [
+  Inicio(
+    imagem: '../img/Carmack.png',
+    texto:
+        'Neste aplicativo falaremos um pouco sobre o Carmack. Ele é um programador de video games estadunidense. Carmack é mais conhecido por suas contribuições no campo de programação de gráficos 3D. Ele é co-fundador da id Software e fundador da companhia Armadillo Aerospace, e em agosto de 2013, tornou-se Diretor técnico da Oculus VR. Trabalhou na Softdisk, id Software, Oculus VR, Meta e fundou a Armadillo Aerospace.',
+    titulo: 'John D. Carmack II',
+  ),
+];
+
+class Home extends StatelessWidget {
+  const Home({super.key});
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
       body: Stack(
+        fit: StackFit.expand,
         children: [
-          // Adiciona o conteúdo acima da imagem de fundo
-          Center(
-            child: Column(
-              children: [
-                // Adiciona a linha com as imagens e o título
-                Row(
-                  mainAxisAlignment: MainAxisAlignment.center,
-                  children: [
-                    
-                    const SizedBox(width: 10), // Espaçamento entre a imagem e o texto
-                    const SizedBox(width: 10), // Espaçamento entre o texto e a imagem
-                    Image.network(
-                      'img/titulo.png',
-                      width: 300, 
-                      
-                    ),
-                    const SizedBox(width: 10), // Espaçamento entre o texto e a imagem
-                  ],
-                ),
-                const SizedBox(height: 20),
-                ElevatedButton(
-                  onPressed: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (context) => Bio(),
-                      ),
-                    );
-                  },
-                    child: Text("B I O G R A F I A"),
-                    style: ButtonStyle(
-                      backgroundColor: MaterialStateProperty.all(Color(0xFFFF7A7A)), 
-                      foregroundColor: MaterialStateProperty.all(Color(0xFFF1F2F2)),  
-                      padding: MaterialStateProperty.all(EdgeInsets.symmetric(vertical: 25)), 
-                      minimumSize: MaterialStateProperty.all(Size(320, 0)), 
-                      shape: MaterialStateProperty.all(RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(10), 
-                      )),
-                  ),
-                ),
-                const SizedBox(height: 20),
-                ElevatedButton(
-                  onPressed: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (context) => Alb(),
-                      ),
-                    );
-                  },
-                    child: Text("Á L B U N S"),
-                    style: ButtonStyle(
-                      backgroundColor: MaterialStateProperty.all(Color(0xFFFF7A7A)), 
-                      foregroundColor: MaterialStateProperty.all(Color(0xFFF1F2F2)),  
-                      padding: MaterialStateProperty.all(EdgeInsets.symmetric(vertical: 25)), 
-                      minimumSize: MaterialStateProperty.all(Size(320, 0)), 
-                      shape: MaterialStateProperty.all(RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(10), 
-                      )),
-                  ),
-                ),
-                const SizedBox(height: 20),
-                ElevatedButton(
-                    onPressed: () {
-                      Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (context) => Pre(),
-                      ),
-                    );
-                  },
-                    child: Text("P R Ê M I O S"),
-                    style: ButtonStyle(
-                      backgroundColor: MaterialStateProperty.all(Color(0xFFFF7A7A)), 
-                      foregroundColor: MaterialStateProperty.all(Color(0xFFF1F2F2)),  
-                      padding: MaterialStateProperty.all(EdgeInsets.symmetric(vertical: 25)), 
-                      minimumSize: MaterialStateProperty.all(Size(320, 0)), 
-                      shape: MaterialStateProperty.all(RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(10), 
-                      )),
-                  ),
-                ),
-                const SizedBox(height: 20),
-                ElevatedButton(
-                  onPressed: () {
-                    Navigator.push(
-                      context,
-                      MaterialPageRoute(
-                        builder: (context) => Cur(),
-                      ),
-                    );
-                  },
-                    child: Text('C U R I O S I D A D E S'),
-                    style: ButtonStyle(
-                      backgroundColor: MaterialStateProperty.all(Color(0xFFFF7A7A)), 
-                      foregroundColor: MaterialStateProperty.all(Color(0xFFF1F2F2)), 
-                      padding: MaterialStateProperty.all(EdgeInsets.symmetric(vertical: 25)), 
-                      minimumSize: MaterialStateProperty.all(Size(320, 0)), 
-                      shape: MaterialStateProperty.all(RoundedRectangleBorder(
-                        borderRadius: BorderRadius.circular(10), 
-                      )),
-                  ),
-                ),
-                const SizedBox(height: 30),
-    
-              ], 
+          Positioned.fill(
+            child: Image.asset(
+              '../img/fundotela1.jpg', // Caminho para a imagem de fundo
+              fit: BoxFit.cover, // Ajusta a imagem para cobrir toda a tela
             ),
+          ),
+          Column(
+            children: inicio.map((inicio_) {
+              return Column(
+                mainAxisAlignment: MainAxisAlignment.center,
+                crossAxisAlignment: CrossAxisAlignment.center,
+                children: [
+                  Padding(
+                    padding: EdgeInsets.fromLTRB(50, 100, 50, 0),
+                    child: Column(
+                      children: [
+                        Image(
+                          image: AssetImage(inicio_.imagem),
+                          width: 200,
+                          height: 200,
+                        ),
+                        const SizedBox(height: 15),
+                        Text(
+                          inicio_.titulo,
+                          style: TextStyle(
+                            color: Color.fromARGB(255, 0, 0, 0),
+                            fontSize: 20,
+                            fontWeight: FontWeight.bold,
+                            fontFamily: "CharisSIL",
+                          ),
+                        ),
+                        const SizedBox(height: 15),
+                        Text(
+                          inicio_.texto,
+                          textAlign: TextAlign.center,
+                          style: TextStyle(
+                            color: Color.fromARGB(255, 0, 0, 0),
+                            fontSize: 20,
+                            fontWeight: FontWeight.w700,
+                            fontFamily: "CharisSIL",
+                          ),
+                        ),
+                        const SizedBox(height: 20),
+                        GestureDetector(
+                          onTap: () {
+                            IrParaSite();
+                          },
+                          child: Image.asset(
+                            'img/Instagram.png',
+                            width: 60,
+                            height: 60,
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ],
+              );
+            }).toList(),
           ),
         ],
       ),
@@ -152,585 +215,291 @@ class TelaMenu extends StatelessWidget {
   }
 }
 
-
+Future<void> IrParaSite() async {
+  final Uri uri = Uri.parse('https://www.instagram.com/john.carmack/');
+  if (!await launchUrl(
+    uri,
+    mode: LaunchMode.externalApplication,
+  )) {
+    throw "Cannot launch url";
+  }
+}
 
 ```
 <br>
 
 
-![image](https://github.com/user-attachments/assets/01c7402a-1e9d-4184-a6bb-dc409ac8b409)
+![image](https://github.com/user-attachments/assets/904e5528-1398-4a32-b3bf-1f52121e0ab5)
+
+
 
 
 ## Tela Biografia
-Na tela Bio, o cabeçalho exibe o título "História" em um fundo de cor rosa claro. O corpo da página é uma rolagem única, centralizada, que apresenta o conteúdo de uma lista (biografia). Para cada item, a tela exibe:
-
-Título em Destaque: Um título estilizado com fundo personalizado (imagem fundoTitulos.png) e texto branco em fonte grande e negrito.
-Imagem do Biografado: Uma imagem centralizada com bordas arredondadas, representando Michael Giacchino.
-Descrição Textual: Um container com fundo rosa claro, bordas arredondadas e texto branco centralizado, que descreve detalhes da vida e carreira do biografado.
+Colocar texto explicando.
 
 ```Dart
-import 'package:flutter/material.dart';
-import 'package:flutter/rendering.dart';
-import 'package:flutter/widgets.dart';
-import 'Biografia.dart';
-
-final List<Biografia> biografia =[
-  Biografia(
-    titulo:'Biografia',
-    texto:'Michael Giacchino nasceu no dia 10 de outubro de 1967 no estado de Nova Jersey, EUA, ele é compositor e ator muito aclamado pelos seus diversos trabalhos, principalmente de composições como: “Married Life” e “Stuff we Did” do filme Up da Dysney e Pixar, além de trabalhos como a composição musical do filme Batman de 2022 dirigido por Matt Revves.',
-    imagem:'img/bio.jpg',
-  ),
-
-];
-
-class Bio extends StatelessWidget {
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        title: const Text('História'),
-        backgroundColor: const Color(0xFFFF7A7A),
-      ),
-      body: SingleChildScrollView(
-        child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 45.0), // Adiciona padding horizontal
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.center,
-            children: biografia.map((_sobre) {
-              return Column(
-                children: [
-                  SizedBox(height: 35,),
-                  Container(
-                    width:800,
-                    height:70,
-                      padding: const EdgeInsets.fromLTRB(10,0,10,10),
-                      decoration: BoxDecoration(
-                        image: DecorationImage(
-                          image: NetworkImage('img/fundoTitulos.png'),
-                          fit:BoxFit.fill,
-                        ),
-                      ),
-                    child: Center(
-                      child: Text(
-                        _sobre.titulo,
-                        style: TextStyle(
-                          fontWeight: FontWeight.w900,
-                          fontSize: 30,
-                          color:Color(0xFFF1F2F2),
-                        ),
-                      ),
-                    ),
-                  ),
-
-                  SizedBox(height: 35),
-
-                  ClipRRect(
-                    borderRadius: BorderRadius.circular(10),
-                    child: Image.network(
-                      _sobre.imagem,
-                      width: 250,
-                    ),
-                  ),
-
-                  SizedBox(height: 35,),
-
-                  Container(
-                    padding: const EdgeInsets.all(10), // Padding interno do container do texto
-                    decoration: BoxDecoration(
-                      color: Color(0xFFFF7A7A), // Cor de fundo do container do texto
-                      borderRadius: BorderRadius.circular(10), // Borda arredondada
-                    ),
-                    child: Text(
-                      _sobre.texto, // Texto do botão
-                      textAlign: TextAlign.center, // Alinha o texto no centro
-                      style: TextStyle(
-                        fontSize: 14,
-                        fontWeight: FontWeight.bold,
-                        color: Color(0xFFF1F2F2), // Cor do texto
-                      ),
-                    ),
-                  ),
-
-                  SizedBox(height: 10,),
-                ],
-              );
-            }).toList(),
-          ),
-        ),
-      ),
-    );
-  }
-}
+Colocar codigo.
 ```
 <br>
 
-
-![image](https://github.com/user-attachments/assets/d4022204-aadb-44ab-937a-7cb1fdc2164f)
-
+Colocar imagens
 
 
 
-## Tela Álbuns
-A tela Alb mostra uma série de álbuns, onde cada um exibe:
+## Tela Jogos
+Ele apresenta uma interface com botões que levam a uma página detalhada para cada jogo, com descrições e imagens.
 
-Título do Álbum: O nome do álbum é exibido em destaque dentro de uma imagem de fundo estilizada (fundoTitulos.png) com texto branco em fonte grande e negrito.
-Imagem do Álbum: Uma imagem centralizada e com bordas arredondadas representando o álbum. A imagem é interativa (usando GestureDetector), e ao tocar nela, o usuário é levado para a tela de descrição detalhada do álbum.
-Navegação para Descrição: A tela DescricaoAlbum abre ao clicar na imagem, mostrando uma visão detalhada com o título e descrição do álbum.
+Estrutura e Funcionalidades:
+Lista jogo:
 
-```Dart
-import 'package:flutter/material.dart';
-import 'Album.dart';
+Contém objetos da classe Jogo, cada um com título, imagens, texto de introdução, nome do jogo e uma descrição de jogabilidade. Essa lista é usada para popular a interface.
+Widget Jogos:
 
-final List<Album> album = [
-  Album(
-     nome:'The Batman',
-    descricao:'A trilha sonora foi lançada pela WaterTower Music em 25 de fevereiro de 2022, uma semana antes do lançamento do filme. ',
-    imagem:'img/albimg/batman.jpg',
-  ),
-  Album(
-    nome:'UP: Altas Aventuras',
-    descricao:'Giacchino escreveu uma trilha baseada no tema do personagem que os cineastas sentiram que melhorou a história do filme.',
-    imagem:'img/albimg/up.jpg',
-  ),
-  Album(
-   nome:'Ratatouille',
-    descricao:'Ratatouille é o álbum da trilha sonora do filme homônimo da Disney/Pixar de 2007, composto por Michael Giacchino.',
-    imagem:'img/albimg/rato.jpg',
-  ),
-  Album(
-   nome:'Black',
-    descricao:'Giacchino fez o Main Theme da Soundtrack original de Black da EA games',
-    imagem:'img/albimg/black.jpg',
-  ),
-  Album(
-    nome:'The Medal of Honor',
-    descricao:'Uma composição feita por Michael e a EA games Soundtrack',
-    imagem:'img/albimg/medal.jpg',
-  ),
-];
+Utiliza um Scaffold com um fundo de imagem (fundotela1.jpg).
+Apresenta uma coluna centralizada que exibe:
+O título "Jogos" em vermelho, estilizado com a fonte "CharisSIL".
+Botões representados por imagens dos jogos. Cada botão, ao ser pressionado, navega para a página de detalhes usando Navigator.push().
+Página de detalhes (DetalhesjogoPage):
 
-class Alb extends StatelessWidget {
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        title: const Text('Álbuns'),
-        backgroundColor: const Color(0xFFFF7A7A),
-      ),
-      body: SingleChildScrollView(
-        child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 45.0),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.center,
-            children: album.map((album) {
-              return Column(
-                children: [
-                  SizedBox(height: 30,),
+Mostra uma barra de navegação personalizada com a opção "Voltar".
+Exibe o nome do jogo em destaque, seguido pelo texto de introdução, uma imagem adicional, uma seção "Jogabilidade" com descrição, e uma imagem final.
+A página é construída com uma estrutura de rolagem (SingleChildScrollView), permitindo que o conteúdo completo seja visualizado.
+Estilização:
+Texto e Botões:
 
-                  Container(
-                    width:800,
-                    height:70,
-                      padding: const EdgeInsets.fromLTRB(10,0,10,10),
-                      decoration: BoxDecoration(
-                        image: DecorationImage(
-                          image: NetworkImage('img/fundoTitulos.png'),
-                          fit:BoxFit.fill,
-                        ),
-                      ),
-                    child: Center(
-                      child: Text(
-                        album.nome,
-                        style: TextStyle(
-                          fontWeight: FontWeight.w900,
-                          fontSize: 30,
-                          color:Color(0xFFF1F2F2),
-                        ),
-                      ),
-                    ),
-                  ),
+O título e os textos são formatados com cores em tons de preto e vermelho, mantendo um contraste forte e estilizado.
+As imagens dos jogos são exibidas em botões que ocupam 200 pixels de largura, convidando os usuários a clicar para explorar mais detalhes.
+Barra de Navegação:
 
-                  SizedBox(height: 30,),
+Configurada com ícones pretos e fundo vermelho para uma identidade visual consistente.
+Fundo e Layout:
 
-                  ClipRRect(
-                    borderRadius: BorderRadius.circular(10),
-                    child: GestureDetector(
-                      onTap: () {
-                        Navigator.push(
-                          context,
-                          MaterialPageRoute(
-                            builder: (context) {
-                                return DescricaoAlbum(album: album);
-                            },
-                          ),
-                        );
-                      },
-                      child: Image.network(
-                        album.imagem,
-                        width: 300,
-                      ),
-                    ),
-                  ),
-
-                  SizedBox(height: 30,),
-                ],
-              );
-            }).toList(),
-          ),
-        ),
-      ),
-    );
-  }
-}
-
-
-class DescricaoAlbum extends StatelessWidget {
-  final Album album;
-
-  DescricaoAlbum({required this.album});
-
-
-  Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        title: const Text('Descrição do Álbum'),
-        backgroundColor: const Color(0xFFFF7A7A),
-      ),
-      body: SingleChildScrollView(
-        child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 45.0), // Adiciona padding horizontal
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.center,
-            children: [
-
-              SizedBox(height: 30,),
-
-              Container(
-                width:800,
-                height:70,
-                  padding: const EdgeInsets.fromLTRB(10,0,10,10),
-                  decoration: BoxDecoration(
-                    image: DecorationImage(
-                      image: NetworkImage('img/fundoTitulos.png'),
-                      fit:BoxFit.fill,
-                    ),
-                  ),
-                child: Center(
-                  child: Text(
-                    album.nome,
-                    style: TextStyle(
-                      fontWeight: FontWeight.w900,
-                      fontSize: 30,
-                      color:Color(0xFFF1F2F2),
-                    ),
-                  ),
-                ),
-              ),
-
-              SizedBox(height: 50,),
-
-              Container(
-                padding: const EdgeInsets.all(10), // Padding interno do container do texto
-                decoration: BoxDecoration(
-                  color: Color(0xFFFF7A7A), // Cor de fundo do container do texto
-                  borderRadius: BorderRadius.circular(10), // Borda arredondada
-                ),
-                child: Column(
-                  crossAxisAlignment: CrossAxisAlignment.start,
-                  children: [
-                    Container(
-                      padding: const EdgeInsets.all(8.0),
-                      decoration: BoxDecoration(
-                        color: Color.fromARGB(255, 247, 181, 181), // Cor de fundo do título
-                        borderRadius: BorderRadius.circular(10),
-                      ),
-                      child: Center(
-                        child: Text(
-                          'DESCRIÇÃO',
-                          style: TextStyle(
-                            fontSize: 22,
-                            fontWeight: FontWeight.bold,
-                            color: Colors.white, // Cor do texto do título
-                          ),
-                        ),
-                      ),
-                    ),
-                    SizedBox(height: 10,),
-                    Text(
-                      album.descricao,
-                      textAlign: TextAlign.center, // Alinha o texto no centro
-                      style: TextStyle(
-                        fontSize: 16,
-                        fontWeight: FontWeight.bold,
-                        color: Color(0xFFF1F2F2), // Cor do texto
-                      ),
-                    ),
-                  ],
-                ),
-              ),
-
-              SizedBox(height: 30,),
-
-              
-                    SizedBox(height: 10,),
-
-                  ],
-                ),
-              ),
-
-              
-            
-          ),
-        
-      
-    );
-  }
-}
-```
-<br>
-
-![image](https://github.com/user-attachments/assets/2f931ed5-44e4-4aa8-90f9-5bded1e7aa31)
-![image](https://github.com/user-attachments/assets/fa3585d3-fb90-4079-86ac-b757988cfdfc)
-![image](https://github.com/user-attachments/assets/c0830b34-0107-48cc-b60a-96026f21e809)
-![image](https://github.com/user-attachments/assets/26f3fd49-ac38-473b-ae78-c1728186e70e)
-
-
-
-## Tela Prêmios
-Na tela Pre, o layout inclui:
-
-Título da Tela: Um cabeçalho com o título "Prêmios" em um fundo rosa claro.
-
-Carrossel de Imagens: Um carrossel implementado com CarouselSlider, que permite ao usuário deslizar horizontalmente pelos prêmios. Cada item no carrossel exibe:
-
-Imagem do Prêmio: Uma imagem representativa do prêmio (como o Oscar ou Grammy) com bordas suaves e redimensionada para se encaixar bem no layout.
-Nome do Prêmio: O nome do prêmio é exibido em um fundo rosa claro, com bordas arredondadas e texto branco centralizado em uma fonte maior e negrito, tornando o visual limpo e destacando o texto.
-Animação e Controle: O carrossel é configurado para rotação automática, com uma pausa de três segundos em cada item, proporcionando uma navegação suave e uma experiência interativa.
+O fundo do aplicativo é preenchido com a imagem fundotela1.jpg, que cobre toda a tela para uma aparência imersiva.
 
 ```Dart
 import 'package:flutter/material.dart';
-import 'Premios.dart';
-import 'package:carousel_slider/carousel_slider.dart';
+import 'Jogo.dart';
 
-final List<Premios> premios = [
-  Premios(
-    nome: 'Oscar de Melhor Trilha Sonora Original', 
-    imagem: 'img/oscar.jpg',
+final List<Jogo> jogo = [
+  Jogo(
+    titulo: 'Jogos',
+    imagem: ['../img/Doom.png', '../img/Tela1.png', '../img/FinalTela1.png'],
+    texto:
+        'O jogo Doom 3, se passa em um universo controlado de forma opressiva e apocalíptico, gira em torno de um fuzileiro espacial sem nome que trabalha para a UAC (Union Aerospace Corporation), lutando contra legiões de demônios e mortos-vivos no submundo e na terra de uma invasão apocalíptica, a fim de sobreviver e posteriormente, na história, salvar a humanidade do perigo.',
+    nome: 'Doom 3',
+    textojogabilidade:
+        'Doom é um jogo de tiro em primeira pessoa, que é jogado através do ponto de vista do personagem principal. O objetivo de cada fase é simplesmente encontrar a saída que leva ao próximo nível, um botão com um sinal "EXIT" em vermelho, enquanto que o objetivo é sobreviver a todos os perigos ao longo do caminho.',
   ),
-  Premios(
-    nome: 'Grammy Award: Melhor Composição Instrumental', 
-    imagem: 'img/grammy.jpg',
+  Jogo(
+    titulo: 'Jogos',
+    imagem: ['../img/Quake.png', '../img/Tela2.png', '../img/FinalTela2.png'],
+    texto:
+        'Quake 4 é um jogo de tiro em primeira pessoa ambientado em um mundo onde os humanos lutam para destruir uma grande ameaça: os Stroggs, uma raça alienígena que combina partes orgânicas com implantes cibernéticos para aumentar suas capacidades assassinas. Com belos gráficos proporcionados pela engine do Doom 3, o jogo entra para a lista de grandes lançamentos da famosa Id Software.',
+    nome: 'Quake 4',
+    textojogabilidade:
+        'A jogabilidade é caracterizada por ação frenética e objetivos rápidos, que requerem pouco raciocínio e muitos tiros. Suporta até 16 jogadores simultaneamente e a missão de Kane é invadir o complexo central e matar o cérebro principal dos Stroggs, o que incapacita os outros alienígenas.',
   ),
-  Premios(
-    nome: 'Annie Award Música em uma Produção de Longa-metragem', 
-    imagem: 'img/annie.jpg',
-  ),
-  Premios(
-    nome: 'GPrêmio BAFTA de Cinema: Melhor Trilha Sonora Original', 
-    imagem: 'img/bafta.jpg',
-  ),
-  Premios(
-    nome: 'Prêmio Goya de Melhor Trilha Sonora Original', 
-    imagem: 'img/goya.jpg',
+  Jogo(
+    titulo: 'Jogos',
+    imagem: ['../img/Wolfs.png', '../img/Tela3.png', '../img/FinalTela3.png'],
+    texto:
+        'Durante a II Guerra Mundial, William “B.J.” Blazkowicz, um agente de elite dos Aliados, recebeu a missão de infiltrar-se no Castelo Wolfenstein para roubar os planos da Operação Eisenfaust, um projeto nazista que visa criar um exército de mutantes. Após ser capturado, Blazkowicz conseguiu escapar, mas agora enfrenta um labirinto repleto de soldados armados. Sua nova missão é roubar os planos secretos antes que os nazis possam concretizar sua ameaça.',
+    nome: 'Wolfenstein 3D',
+    textojogabilidade:
+        'É um jogo de tiro em primeira pessoa, em que o  jogador enfrenta inimigos com diversas armas. A exploração permite coletar itens e descobrir segredos, enquanto a inteligência artificial dos inimigos aumenta o desafio. Com gráficos simples e uma estética retro, o jogo estabeleceu muitas bases para o gênero FPS.',
   ),
 ];
 
-class Pre extends StatelessWidget {
-  const Pre({Key? key});
+class Jogos extends StatelessWidget {
+  const Jogos({super.key});
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('Prêmios'),
-        backgroundColor: const Color(0xFFFF7A7A),
-      ),
-      body: Column(
+      body: Stack(
+        fit: StackFit.expand,
         children: [
-          SizedBox(height: 20), // Espaço acima do carrossel
-          CarouselSlider.builder(
-            itemCount: premios.length,
-            itemBuilder: (context, index, realIndex) {
-              final _plataforma = premios[index];
-              return Column(
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  Image.network(
-                    _plataforma.imagem,
-                    width: 250,
-                    height: 250,
-                    fit: BoxFit.contain,
-                  ),
-                  SizedBox(height: 40),
-                  Container(
-                    decoration: BoxDecoration(
-                      color: const Color(0xFFFF7A7A), // Cor de fundo do nome da plataforma
-                      borderRadius: BorderRadius.circular(10),
-                    ),
-                    padding: const EdgeInsets.all(8.0),
-                    child: Text(
-                      _plataforma.nome,
-                      textAlign: TextAlign.center,
-                      style: const TextStyle(
-                        fontSize: 25,
-                        fontWeight: FontWeight.bold,
-                        color: Colors.white, // Cor do texto
-                      ),
-                    ),
-                  ),
-                ],
-              );
-            },
-            options: CarouselOptions(
-              height: 500,
-              enlargeCenterPage: true,
-              autoPlay: true,
-              autoPlayInterval: Duration(seconds: 3),
-              autoPlayAnimationDuration: Duration(milliseconds: 800),
-              enableInfiniteScroll: true,
-              viewportFraction: 0.7,
+          Positioned.fill(
+            child: Image.asset(
+              '../img/fundotela1.jpg', // Caminho para a imagem de fundo
+              fit: BoxFit.cover, // Ajusta a imagem para cobrir toda a tela
             ),
           ),
-        ],
-      ),
-    );
-  }
-}
-
-```
-<br>
-
-![image](https://github.com/user-attachments/assets/f09e4848-41a8-4d77-8fd3-4d1bbf7ce939)
-![image](https://github.com/user-attachments/assets/9f4d4bbc-d1cc-4d7e-ac41-7dcc5d36ac95)
-
-
-## Tela Personagens
-A estrutura e estilo da interface inclui:
-
-AppBar Personalizada: O cabeçalho exibe o título "Curiosidades" com fundo rosa claro, criando uma identidade visual que harmoniza com a paleta de cores.
-
-Seção de Título Geral: Um título "CURIOSIDADES" centralizado no topo da tela aparece dentro de uma caixa com fundo decorado, usando uma imagem de fundo e texto em branco. Essa seção ajuda a contextualizar o conteúdo e separa visualmente o título do restante da página.
-
-Lista de Curiosidades:
-
-Cada curiosidade é apresentada como uma Container estilizada com bordas arredondadas e fundo em um tom de rosa.
-Título de cada Curiosidade: Em um contêiner menor com cor de fundo levemente mais escura, o título aparece em letras brancas e em negrito, centralizado.
-Texto da Curiosidade: Abaixo do título, cada curiosidade tem uma breve descrição. O texto está centralizado e estilizado com uma cor clara, tornando-o legível e bem integrado ao tema geral da tela.
-Espaçamento e Layout: Cada curiosidade possui espaçamentos adequados entre si, criando uma separação visual agradável entre os itens e facilitando a leitura.
-
-```Dart
-import 'package:flutter/material.dart';
-import 'Curiosidade.dart';
-
-final List<Curiosidade> curiosidade = [
-   Curiosidade(
-    titulo: 'DISNEYLÂNDIA', 
-    texto: 'Ele criou a música para a versão atualizada de 2005 de Space Mountain na Disneylândia.',
-  ),
-  Curiosidade(
-    titulo: 'SOBRENOME', 
-    texto: 'Seu sobrenome é pronunciado "juh-kee-no"."',
-  ),
-  Curiosidade(
-    titulo: 'FORMAÇÃO', 
-    texto: 'Formou-se na Escola de Artes Visuais com BFA em Cinema e Vídeo em 1990.',
-  ),
-];
-
-class Cur extends StatelessWidget {
-  const Cur({Key? key});
-
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        title: const Text('Curiosidades'),
-        backgroundColor: const Color(0xFFFF7A7A),
-      ),
-      body: SingleChildScrollView(
-        child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 45.0), // Adiciona padding horizontal
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.center,
+          Column(
             children: [
-              SizedBox(height: 35),
-
-              Container(
-                width:800,
-                height:70,
-                  padding: const EdgeInsets.fromLTRB(10,0,10,10),
-                  decoration: BoxDecoration(
-                    image: DecorationImage(
-                      image: NetworkImage('img/fundoTitulos.png'),
-                      fit:BoxFit.fill,
-                    ),
-                  ),
-                child: Center(
-                  child: Text(
-                    'CURIOSIDADES',
-                    style: TextStyle(
-                      fontWeight: FontWeight.w900,
-                      fontSize: 30,
-                      color:Color(0xFFF1F2F2),
-                    ),
-                  ),
+              SizedBox(
+                height: 20,
+              ),
+              Text(
+                jogo[0].titulo!,
+                style: TextStyle(
+                  color: Color.fromARGB(255, 211, 1, 1),
+                  fontSize: 40,
+                  fontWeight: FontWeight.w500,
+                  fontFamily: "CharisSIL",
                 ),
               ),
-
-              SizedBox(height: 40),
-
+              SizedBox(
+                height: 20,
+              ),
               Column(
-                children: curiosidade.map((_curiosidade){
+                children: jogo.map((jogo_) {
                   return Column(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    crossAxisAlignment: CrossAxisAlignment.center,
                     children: [
-                      Container(
-                        padding: const EdgeInsets.all(10), // Padding interno do container do texto
-                        decoration: BoxDecoration(
-                          color: Color(0xFFFF7A7A), // Cor de fundo do container do texto
-                          borderRadius: BorderRadius.circular(10), // Borda arredondada
-                        ),
+                      Padding(
+                        padding: EdgeInsets.fromLTRB(50, 20, 50, 0),
                         child: Column(
-                          crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Container(
-                              padding: const EdgeInsets.all(8.0),
-                              decoration: BoxDecoration(
-                                color: Color.fromARGB(255, 248, 144, 144), // Cor de fundo do título
-                                borderRadius: BorderRadius.circular(10),
+                            ElevatedButton(
+                              style: ElevatedButton.styleFrom(
+                                shape: RoundedRectangleBorder(
+                                    borderRadius: BorderRadius.circular(0)),
+                                padding: EdgeInsets.fromLTRB(0, 0, 0, 0),
                               ),
-                              child: Center(
-                                child: Text(
-                                  _curiosidade.titulo,
-                                  style: TextStyle(
-                                    fontSize: 16,
-                                    fontWeight: FontWeight.bold,
-                                    color: Colors.white, // Cor do texto do título
+                              onPressed: () {
+                                Navigator.push(
+                                  context,
+                                  MaterialPageRoute(
+                                    builder: (context) {
+                                      return DetalhesjogoPage(jogo: jogo_);
+                                    },
                                   ),
-                                ),
+                                );
+                              },
+                              child: Image(
+                                image: AssetImage(jogo_.imagem[0]),
+                                width: 200,
+                                fit: BoxFit.cover,
                               ),
                             ),
-
-                            SizedBox(height: 10,),
-
+                            const SizedBox(height: 5),
                             Text(
-                              _curiosidade.texto,
-                              textAlign: TextAlign.center, // Alinha o texto no centro
+                              jogo_.nome,
                               style: TextStyle(
-                                fontSize: 12,
+                                color: Color.fromARGB(255, 0, 0, 0),
+                                fontSize: 20,
                                 fontWeight: FontWeight.bold,
-                                color: Color(0xFFF1F2F2), // Cor do texto
+                                fontFamily: "CharisSIL",
                               ),
                             ),
+                            const SizedBox(height: 5),
                           ],
                         ),
                       ),
-                      SizedBox(height: 35),
-                    ], 
-                  );   
+                    ],
+                  );
                 }).toList(),
               ),
             ],
           ),
+        ],
+      ),
+    );
+  }
+}
+
+class DetalhesjogoPage extends StatelessWidget {
+  final Jogo jogo;
+
+  const DetalhesjogoPage({super.key, required this.jogo});
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        iconTheme: const IconThemeData(
+          color: Color.fromARGB(255, 0, 0, 0),
+          size: 40,
         ),
+        title: Text(
+          'Voltar',
+          style: const TextStyle(
+            color: Color.fromARGB(255, 0, 0, 0),
+            fontWeight: FontWeight.bold,
+          ),
+        ),
+        backgroundColor: const Color.fromARGB(255, 223, 0, 0),
+      ),
+      body: Stack(
+        children: [
+          Container(
+            decoration: const BoxDecoration(
+              image: DecorationImage(
+                image: AssetImage('img/fundotela1.jpg'),
+                fit: BoxFit.cover,
+              ),
+            ),
+          ),
+          SingleChildScrollView(
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              crossAxisAlignment: CrossAxisAlignment.center,
+              children: [
+                const SizedBox(height: 30),
+                Padding(
+                  padding: EdgeInsets.fromLTRB(20, 0, 20, 0),
+                  child: Column(
+                    children: [
+                      Text(
+                        jogo.nome,
+                        style: const TextStyle(
+                          fontSize: 35,
+                          fontWeight: FontWeight.bold,
+                          color: Color.fromARGB(255, 212, 0, 0),
+                        ),
+                      ),
+                      const SizedBox(height: 20),
+                      Text(
+                        jogo.texto,
+                        textAlign: TextAlign.justify,
+                        style: const TextStyle(
+                          fontSize: 22,
+                          fontWeight: FontWeight.w400,
+                          color: Color.fromARGB(255, 0, 0, 0),
+                        ),
+                      ),
+                      const SizedBox(height: 20),
+                      Image(
+                        image: AssetImage(jogo.imagem[1]),
+                        fit: BoxFit.cover,
+                        width: 450,
+                      ),
+                      const SizedBox(height: 20),
+                      Text(
+                        'Jogabilidade',
+                        textAlign: TextAlign.start,
+                        style: const TextStyle(
+                          fontSize: 22,
+                          fontWeight: FontWeight.bold,
+                          color: Color.fromARGB(255, 0, 0, 0),
+                        ),
+                      ),
+                      const SizedBox(height: 20),
+                      Text(
+                        jogo.textojogabilidade,
+                        textAlign: TextAlign.justify,
+                        style: const TextStyle(
+                          fontSize: 22,
+                          fontWeight: FontWeight.w400,
+                          color: Color.fromARGB(255, 0, 0, 0),
+                        ),
+                      ),
+                      const SizedBox(height: 20),
+                      Image(
+                        image: AssetImage(jogo.imagem[2]),
+                        fit: BoxFit.cover,
+                        width: 450,
+                      ),
+                      const SizedBox(height: 50),
+                    ],
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ],
       ),
     );
   }
@@ -740,7 +509,10 @@ class Cur extends StatelessWidget {
 ```
 <br>
 
-![image](https://github.com/user-attachments/assets/980e8b5f-bb8a-4ae4-9c61-9ae0d40a0459)
-
-
-
+![image](https://github.com/user-attachments/assets/f454a364-b222-4249-8031-fac0590dbb3b)
+![image](https://github.com/user-attachments/assets/8ba0e7ea-d7bd-4bed-9fb5-bfb6c3c5b9d6)
+![image](https://github.com/user-attachments/assets/c97868ac-3565-4404-8753-de617fb8054c)
+![image](https://github.com/user-attachments/assets/c3b549df-8c4d-4805-8371-153538b30ed9)
+![image](https://github.com/user-attachments/assets/fb7a1f01-e582-49b7-86c7-6d6725dc7c05)
+![image](https://github.com/user-attachments/assets/29a2ec84-1c2b-46de-9e8a-97af46ca5809)
+![image](https://github.com/user-attachments/assets/e0a4f2f1-7757-4042-a64d-eaf8edece541)
