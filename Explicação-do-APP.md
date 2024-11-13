@@ -5,7 +5,7 @@ No widget MainApp, o tema configura um fundo azul-violeta. A tela principal Tela
 Cada botão possui um estilo com fundo rosa, texto claro, bordas arredondadas e espaçamento interno significativo. O layout é organizado com espaçamentos entre a imagem e os botões, proporcionando uma estrutura limpa e centralizada.
 
 
-Dart
+```Dart
 import 'package:flutter/material.dart';
 import 'Pre.dart';  
 import 'Cur.dart';
@@ -154,7 +154,7 @@ class TelaMenu extends StatelessWidget {
 
 
 
-
+```
 <br>
 
 
@@ -168,7 +168,7 @@ Título em Destaque: Um título estilizado com fundo personalizado (imagem fundo
 Imagem do Biografado: Uma imagem centralizada com bordas arredondadas, representando Michael Giacchino.
 Descrição Textual: Um container com fundo rosa claro, bordas arredondadas e texto branco centralizado, que descreve detalhes da vida e carreira do biografado.
 
-Dart
+```Dart
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/widgets.dart';
@@ -261,7 +261,7 @@ class Bio extends StatelessWidget {
     );
   }
 }
-
+```
 <br>
 
 
@@ -277,7 +277,7 @@ Título do Álbum: O nome do álbum é exibido em destaque dentro de uma imagem 
 Imagem do Álbum: Uma imagem centralizada e com bordas arredondadas representando o álbum. A imagem é interativa (usando GestureDetector), e ao tocar nela, o usuário é levado para a tela de descrição detalhada do álbum.
 Navegação para Descrição: A tela DescricaoAlbum abre ao clicar na imagem, mostrando uma visão detalhada com o título e descrição do álbum.
 
-Dart
+```Dart
 import 'package:flutter/material.dart';
 import 'Album.dart';
 
@@ -485,7 +485,7 @@ class DescricaoAlbum extends StatelessWidget {
     );
   }
 }
-
+```
 <br>
 
 ![image](https://github.com/user-attachments/assets/2f931ed5-44e4-4aa8-90f9-5bded1e7aa31)
@@ -506,7 +506,7 @@ Imagem do Prêmio: Uma imagem representativa do prêmio (como o Oscar ou Grammy)
 Nome do Prêmio: O nome do prêmio é exibido em um fundo rosa claro, com bordas arredondadas e texto branco centralizado em uma fonte maior e negrito, tornando o visual limpo e destacando o texto.
 Animação e Controle: O carrossel é configurado para rotação automática, com uma pausa de três segundos em cada item, proporcionando uma navegação suave e uma experiência interativa.
 
-Dart
+```Dart
 import 'package:flutter/material.dart';
 import 'Premios.dart';
 import 'package:carousel_slider/carousel_slider.dart';
@@ -596,7 +596,7 @@ class Pre extends StatelessWidget {
   }
 }
 
-
+```
 <br>
 
 ![image](https://github.com/user-attachments/assets/f09e4848-41a8-4d77-8fd3-4d1bbf7ce939)
@@ -617,7 +617,7 @@ Título de cada Curiosidade: Em um contêiner menor com cor de fundo levemente m
 Texto da Curiosidade: Abaixo do título, cada curiosidade tem uma breve descrição. O texto está centralizado e estilizado com uma cor clara, tornando-o legível e bem integrado ao tema geral da tela.
 Espaçamento e Layout: Cada curiosidade possui espaçamentos adequados entre si, criando uma separação visual agradável entre os itens e facilitando a leitura.
 
-Dart
+```Dart
 import 'package:flutter/material.dart';
 import 'Curiosidade.dart';
 
@@ -737,7 +737,10 @@ class Cur extends StatelessWidget {
 }
 
 
-
+```
 <br>
 
 ![image](https://github.com/user-attachments/assets/980e8b5f-bb8a-4ae4-9c61-9ae0d40a0459)
+
+
+
