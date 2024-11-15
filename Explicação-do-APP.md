@@ -474,6 +474,8 @@ Cabeçalho: Apresenta o nome e a imagem de perfil de Carmack.
 Corpo: Exibe a biografia e informações sobre as empresas onde trabalhou.
 Este layout foi projetado para ser responsivo e inclui uma rolagem (SingleChildScrollView) para facilitar a navegação em telas menores.
 
+<img src="https://github.com/Gabriele-sousa/John_D_Carmack_pdm/blob/main/img/Captura%20de%20tela%202024-11-14%20214419.png" width="800">
+
 ***
 
 ## Tela Jogos
