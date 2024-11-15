@@ -453,9 +453,28 @@ class Biografia extends StatelessWidget {
 ```
 <br>
 
-Colocar imagens
+Pacotes Importados: Importa classes necessárias, como BiografiaClass, Empresa, ImagemClass e Material, para a estrutura de componentes e widgets do Flutter.
 
+Classe Biografia: Define o widget principal da biografia de John Carmack.
 
+Atributos:
+
+`imagemavatar` e `variascarmack`: Instâncias da classe `ImagemClass` para exibir imagens do avatar e outras imagens de Carmack.
+carmack: Instância de `BiografiaClass`, contendo informações pessoais e uma descrição sobre Carmack.
+`softdisk`, `oculus`, `idsoftware`: Instâncias de Empresa, representando as empresas com as quais Carmack esteve associado.
+`Método build`: Define a estrutura visual da interface.
+
+`Stack`: Organiza o layout em camadas, com uma imagem de fundo e um overlay com informações de Carmack.
+`Container` e `Positioned`: Usados para criar um cabeçalho com a imagem e nome de Carmack e o corpo do texto.
+`Column` e `Text`: Utilizados para exibir a biografia de Carmack, com uma seção "Sobre mim" e detalhes sobre as empresas SoftDisk, Oculus e id Software.
+Estrutura Visual
+
+Cabeçalho: Apresenta o nome e a imagem de perfil de Carmack.
+
+Corpo: Exibe a biografia e informações sobre as empresas onde trabalhou.
+Este layout foi projetado para ser responsivo e inclui uma rolagem (SingleChildScrollView) para facilitar a navegação em telas menores.
+
+***
 
 ## Tela Jogos
 Ele apresenta uma interface com botões que levam a uma página detalhada para cada jogo, com descrições e imagens.
