@@ -750,3 +750,5 @@ class DetalhesjogoPage extends StatelessWidget {
 ![image](https://github.com/user-attachments/assets/fb7a1f01-e582-49b7-86c7-6d6725dc7c05)
 ![image](https://github.com/user-attachments/assets/29a2ec84-1c2b-46de-9e8a-97af46ca5809)
 ![image](https://github.com/user-attachments/assets/e0a4f2f1-7757-4042-a64d-eaf8edece541)
+
+https://youtube.com/shorts/t4ZrJcAWtdI?si=BiTfRHGqSUQ5c_Np
